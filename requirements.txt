@@ -1,0 +1,7 @@
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+pandas==2.2.3
+openpyxl>=3.1
+ucimlrepo>=0.0.7
+psutil>=5.9
